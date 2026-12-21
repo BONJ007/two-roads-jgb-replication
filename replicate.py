@@ -524,7 +524,7 @@ def analyse(data_dir):
           (D(2025, 6, 23), "Superlong issuance cuts proposed (20 Jun, after the close)"),
           (D(2026, 1, 19), "Weekend reports of a temporary zero consumption tax on food (17 Jan)"),
           (D(2026, 1, 20), "Dissolution and food consumption-tax pledge (19 Jan, 18:00); 20-year auction"),
-          (D(2026, 1, 21), "Finance minister calls for calm; no new deficit-financing bonds (20 Jan, Davos)"), (D(2026, 6, 25), "Investment roadmap (24 Jun, after the close); 20-year auction"))
+          (D(2026, 1, 21), "Finance minister calls for calm; no additional bond issuance (interview published 20 Jan, 23:12)"), (D(2026, 6, 25), "Investment roadmap (24 Jun, after the close); 20-year auction"))
     T["table9_baseline_news"] = []
     for d, news in T9:
         row = {"date": d.isoformat(), "news": news}
@@ -563,7 +563,7 @@ def analyse(data_dir):
 
 
 # ---------------------------------------------------------------------------
-# Numbers printed in the paper (draft v0.5) and the check
+# Numbers printed in the paper (draft v0.6) and the check
 # ---------------------------------------------------------------------------
 def expected():
     E = {}

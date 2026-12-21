@@ -3,7 +3,7 @@
 **"Two Roads to a Thirty-Year High: Supply News, Policy Expectations, and Japan's 2026 Bond Selloff"**
 Hidetoshi Itoh (hidetoshi.itoh@gmail.com)
 
-Package version 1.3, 21 December 2026. It matches manuscript draft v0.5.
+Package version 1.3.1, 21 December 2026. It matches manuscript draft v0.6.
 
 ## What the package does
 
