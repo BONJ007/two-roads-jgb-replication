@@ -1,5 +1,7 @@
 """Figures 1-4 of the paper as SVG files (standard library only). Called by replicate.py.
 
+The figure titles are not drawn on the figures; they are in the captions of the paper.
+
 Colours: blue #257de0, orange #f47230, aqua #00b894 on white; lines are labelled directly.
 """
 import os
@@ -9,7 +11,7 @@ BLUE, ORANGE, AQUA = "#257de0", "#f47230", "#00b894"
 INK, INK2, GRID, AXIS, BAND = "#191919", "#666666", "#e7e7e7", "#c2c2c2", "#f3f3f3"
 FONT = "Helvetica, Arial, sans-serif"
 W, H = 900, 500
-L, R, T, B = 70, 150, 50, 60  # margins; the right margin holds the direct labels
+L, R, T, B = 70, 150, 30, 60  # margins; the right margin holds the direct labels
 
 
 def esc(s):
@@ -105,7 +107,6 @@ def fig1(jp, out):
         x, y = X(days.index(d)), Y(lv[d][10])
         s.dot(x, y, ORANGE, 5)
         s.text(x, y - 14, lab, 12, INK, "middle" if d.month == 10 else "start")
-    s.text(L, 28, "Figure 1. JGB yields, June–October 2026 (daily close, MOF constant-maturity series)", 15, INK, weight="bold")
     s.save(os.path.join(out, "fig1_yields.svg"))
 
 
@@ -133,7 +134,6 @@ def fig2(obs, M, out):
         s.dot(pts[-1][0], pts[-1][1], col)
         s.text(pts[-1][0] + 10, pts[-1][1] + 4, "%s  %+.0f bp" % (name, cum[n][-1]), 13, INK)
     s.text(L - 50, T - 8, "bp", 12, INK2)
-    s.text(L, 28, "Figure 2. Cumulative unexplained change since 29 May 2026 (basis points)", 15, INK, weight="bold")
     s.text(L, 500, "Residual from a baseline regression (Jan 2025–May 2026) on the 2-year JGB yield and the previous session's U.S. 2- and 10-year", 11, INK2)
     s.text(L, 514, "yields and Brent, including the regression constant (%.2f bp a day at 10 years, %.2f bp at 30 years)." % (M[10].beta[0], M[30].beta[0]), 11, INK2)
     s.save(os.path.join(out, "fig2_cumulative.svg"))
@@ -171,7 +171,6 @@ def fig3(panel, a0, a1, t1, out):
     s.text(lx + 12, ly + 4, "Jan 2025–May 2026", 12, INK)
     s.dot(lx, ly + 22, ORANGE, 5)
     s.text(lx + 12, ly + 26, "Jun–Oct 2026", 12, INK)
-    s.text(L, 28, "Figure 3. Auction surprises and same-maturity unexplained moves, 10- to 40-year JGBs", 15, INK, weight="bold")
     s.text((L + W - R) / 2, 540 - 14, "Bid-to-cover surprise (standardised within maturity; negative = weaker than the previous six auctions)", 12, INK2, "middle")
     s.text(L - 50, T + 10, "z", 12, INK2)
     s.save(os.path.join(out, "fig3_auctions.svg"))
@@ -204,7 +203,6 @@ def fig4(june, out):
     s.text(X(len(years) - 1) - 14, Y(v26) + 4, "2026: %+.1f bp" % v26, 13, INK, "end")
     s.line(L, H - B, W - R, H - B, AXIS)
     s.text(L - 50, T - 8, "bp", 12, INK2)
-    s.text(L, 28, "Figure 4. Change in the 30-year JGB yield on the last trading day of June, 2000–2026", 15, INK, weight="bold")
     s.save(os.path.join(out, "fig4_june_end.svg"))
 
 

@@ -3,7 +3,7 @@
 **"Two Roads to a Thirty-Year High: Supply News, Policy Expectations, and Japan's 2026 Bond Selloff"**
 Hidetoshi Itoh (hidetoshi.itoh@gmail.com)
 
-Package version 1.3.1, 21 December 2026. It matches manuscript draft v0.6.
+Package version 1.4, 21 December 2026. It matches manuscript draft v0.9. Version 1.4 removes the titles from the figures, which now appear only in the captions of the paper; every number is the same as in version 1.3.
 
 ## What the package does
 
@@ -19,6 +19,7 @@ The code uses the Python standard library only. You do not need third-party pack
 | `figures.py` | Draws Figures 1–4 as SVG files (called by `replicate.py`) |
 | `xlsread.py` | Reads the two Excel 97–2003 (`.xls`) data files, so no spreadsheet program is needed |
 | `README.md` | This file |
+| `LICENSE` | MIT License |
 
 ## Data
 
@@ -62,7 +63,7 @@ The script prints the number of checks and mismatches. With the files above it r
 | `table8_second_leg_2y.csv` | Table 8 (the ten largest residuals; the paper prints five) |
 | `table9_baseline_news.csv` | Table 9 (fiscal and issuance news in the baseline period) |
 | `robustness_two_day_windows.csv` | Section 7, two-day windows |
-| `figures/fig1_yields.svg` … `fig4_june_end.svg` | Figures 1–4. The PNG files in the manuscript were rendered from these SVG files in a headless browser |
+| `figures/fig1_yields.svg` … `fig4_june_end.svg` | Figures 1–4. The PNG files in the manuscript and the PDF files submitted with it were rendered from these SVG files in a headless browser |
 | `all_numbers.csv` | Every number the script computes, by name |
 | `check_report.txt` | Each number next to the value printed in the paper |
 
@@ -77,9 +78,13 @@ The script prints the number of checks and mismatches. With the files above it r
 7. **Brent, 12 June to 9 July.** The paper compares the spot prices on the two calendar dates ($88.64 and $74.46, a fall of 16.0%). Under the timing rule above, the regressors for the Tokyo window from 12 June to 9 July cover the prices of 11 June and 8 July instead; their sum is a log change of −19.4%, which `check_report.txt` lists for information. Likewise, the fall of 4.8% between 12 and 15 June cited in Section 6.7 compares the spot prices on those two dates; it enters the regressors only for 16 June.
 8. **Table 9 and the baseline standard deviation.** Table 9 uses the residuals of Table 3. The standard deviations "without the four news days" re-estimate Table 3 without 20 May 2025, 27 May 2025, 20 January 2026 and 21 January 2026 (335 days).
 
+## Use of AI tools
+
+The code was written with the assistance of Claude (Opus 5 and Opus 5.5; Anthropic) in December 2026, as declared in the paper. `check_report.txt` compares every number the code computes with the value printed in the paper.
+
 ## License
 
-[To be decided. The MIT License is the usual choice for code of this kind. The data remain subject to their providers' terms of use.]
+The code is released under the MIT License (see `LICENSE`). The data are not included in the package; they remain subject to their providers' terms of use.
 
 ## Citation
 
