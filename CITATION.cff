@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Replication package for \"Two Roads to a Thirty-Year High: Supply News, Policy Expectations, and Japan's 2026 Bond Selloff\""
+authors:
+  - family-names: Itoh
+    given-names: Hidetoshi
+    affiliation: "InnoPeace Holdings Co., LTD."
+version: "1.5"
+date-released: 2026-12-29
+license: MIT
+repository-code: "https://github.com/BONJ007/two-roads-jgb-replication"

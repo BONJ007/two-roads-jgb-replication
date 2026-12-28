@@ -3,7 +3,7 @@
 **"Two Roads to a Thirty-Year High: Supply News, Policy Expectations, and Japan's 2026 Bond Selloff"**
 Hidetoshi Itoh (hidetoshi.itoh@gmail.com)
 
-Package version 1.4, 21 December 2026. It matches manuscript draft v0.9. Version 1.4 removes the titles from the figures, which now appear only in the captions of the paper; every number is the same as in version 1.3.
+Package version 1.5, 29 December 2026. It matches the submitted version of the paper (29 December 2026). Version 1.5 changes only this README and adds `CITATION.cff`; the code and every number are the same as in version 1.4, which removed the titles from the figures.
 
 ## What the package does
 
@@ -20,6 +20,7 @@ The code uses the Python standard library only. You do not need third-party pack
 | `xlsread.py` | Reads the two Excel 97–2003 (`.xls`) data files, so no spreadsheet program is needed |
 | `README.md` | This file |
 | `LICENSE` | MIT License |
+| `CITATION.cff` | Citation metadata, read by GitHub and Zenodo |
 
 ## Data
 
@@ -88,4 +89,8 @@ The code is released under the MIT License (see `LICENSE`). The data are not inc
 
 ## Citation
 
-[To be added with the repository identifier.]
+If you use the code, please cite the paper:
+
+Itoh, H. (2026). Two Roads to a Thirty-Year High: Supply News, Policy Expectations, and Japan's 2026 Bond Selloff. Working paper.
+
+Each release of this repository is archived on Zenodo, which assigns it a DOI. The DOI of the version used in the paper is given in the paper's Data and Code Availability statement.
